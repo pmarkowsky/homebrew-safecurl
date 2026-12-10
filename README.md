@@ -1,28 +1,24 @@
-# pmarkowsky/tap
+# pmarkowsky/safecurl
 
-Homebrew formulae for my projects.
-
-## safecurl
-
-[safecurl](https://github.com/pmarkowsky/safecurl) is a curl-like HTTP client
-for macOS that checks each URL with Safari's Safe Browsing service before it
-fetches it.
+Homebrew tap for [safecurl](https://github.com/pmarkowsky/safecurl), a
+curl-like HTTP client for macOS that checks each URL with Safari's Safe
+Browsing service before it fetches it.
 
 ```bash
-brew install pmarkowsky/tap/safecurl
+brew tap pmarkowsky/safecurl
+brew install safecurl
 ```
 
-Or tap once and install by name:
+Or in one step:
 
 ```bash
-brew tap pmarkowsky/tap
-brew install safecurl
+brew install pmarkowsky/safecurl/safecurl
 ```
 
 In a `Brewfile`:
 
 ```ruby
-tap "pmarkowsky/tap"
+tap "pmarkowsky/safecurl"
 brew "safecurl"
 ```
 
