@@ -6,6 +6,11 @@ class Safecurl < Formula
   license "Apache-2.0"
   head "https://github.com/pmarkowsky/safecurl.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/pmarkowsky/homebrew-safecurl/releases/download/safecurl-0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "308f6166eaf6f99be49710274c8b80b77c68811a62ea0002eafed605dfffaee7"
+  end
+
   depends_on "rust" => :build
   depends_on :macos
 
